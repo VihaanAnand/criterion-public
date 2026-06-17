@@ -1,5 +1,5 @@
 # criterion
-Public display for Criterion - an app developed by me and Shriyaan Chatterjee.
+Criterion is an iOS app for debate, designed to help you improve. Email us at [criterionhelp@gmail.com](mailto:criterionhelp@gmail.com).
 
 ## Links
 - Download - [https://apps.apple.com/us/app/criterion/id6751784325](https://apps.apple.com/us/app/criterion/id6751784325)
